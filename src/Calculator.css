@@ -1,0 +1,9 @@
+.outer{
+    background: linear-gradient(321deg,rgb(103, 159, 231),white);
+    border-radius: 1%;
+}
+.inner1{
+    background: linear-gradient(321deg,rgb(191, 213, 242),white);
+    border-radius: 1%;
+   padding: 5% 10%;
+}
